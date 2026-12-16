@@ -145,7 +145,8 @@ dialog{border:1px solid var(--brand-blue);border-radius:4px;background:var(--whi
   #bridal-morning figure {font-size:12px;margin-bottom:calc(26px + 1lh)}
 }
 .party-grid h3 {font-size:clamp(22px,2.2vw,27px)}
-.party-grid .btn {align-self:flex-start;margin-top:auto;font-weight:400;padding-inline:20px}
+.party-grid .btn {align-self:flex-start;margin-top:auto}
+.party-grid .btn, #kids-program .btn {font-weight:400;padding-inline:20px}
 .parties > p {margin:16px 0 0}
 @media(max-width:680px){
   .party-grid {grid-template-columns:1fr}
