@@ -1,15 +1,19 @@
-hero.jpg: https://www.pexels.com/photo/28815667/
-portrait.jpg: https://www.pexels.com/photo/30138397/
-ceremony.jpg: https://www.pexels.com/photo/35629369/
-hotel.jpg: https://www.pexels.com/photo/6186819/
-couple.jpg: https://www.pexels.com/photo/34580047/
+﻿wedding-hall.jpg: Изображение зала предоставлено заказчиком
+wedding-rings.jpg: wedding-bands-hands-bride-groom-with-beautiful-wedding-bouquet-made-greenery-white-flowers.jpg
+registration.jpg: фото регистрация.png
+wedding-room.jpg: wedding room.png
+couple-with-wedding-rings.jpg: Фото предоставлено заказчиком
 hall.jpg: https://www.pexels.com/photo/17206146/
 cake.jpg: https://www.pexels.com/photo/35114136/
-table.jpg: https://www.pexels.com/photo/28981054/
+intimate-wedding.jpg: Визуализация сервировки для камерной свадьбы, ImageGen
 party.jpg: https://www.pexels.com/photo/29040997/
-widehall.jpg: https://www.pexels.com/photo/36028895/
+grand-wedding.jpg: Визуализация свадебного декора по фотографии заказчика, ImageGen
 27793208.jpg: https://www.pexels.com/photo/27793208/ — Anastasia Nagibina
 27691945.jpg: https://www.pexels.com/photo/27691945/ — Anastasia Nagibina
 6779882.jpg: https://www.pexels.com/photo/stylish-bride-adjusting-earring-and-looking-at-mirror-6779882/
 cheber-apartment.jpg: CheberResortWebsite/assets/img/rooms/apartments/apartment-bedroom-window-view.jpg
 kids-program.png: CheberGraduationParties/images/белка/detskiysad.png
+grand-wedding-matte.jpg: ImageGen, свадебное оформление большого зала с матовым полом на основе grand-wedding.jpg
+boysroom4.jpg: boysroom4.png
+cheber-apartment-neutral.jpg: Вариант оформления номера с нейтральным текстилем, ImageGen по фото апартаментов «Чебера»
+bridal-party.jpg: Фотография девичника предоставлена заказчиком
